@@ -581,13 +581,16 @@ func main() {
 
 	mygo.App.WhenReady(func() {
 		app.win = mygo.NewWindow(mygo.WindowOptions{
-			Title:          "Bootie",
-			Width:          winW,
-			Height:         winH,
-			MinWidth:       540,
-			MinHeight:      winH,
-			UseContentSize: true,
-			Content:        ui.View(app.view),
+			Title:             "Bootie",
+			Width:             winW,
+			Height:            winH,
+			MinWidth:          540,
+			MinHeight:         winH,
+			DisableResize:     true,
+			DisableMaximize:   true,
+			DisableFullScreen: true,
+			UseContentSize:    true,
+			Content:           ui.View(app.view),
 		})
 	})
 
